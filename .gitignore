@@ -1,0 +1,12 @@
+# System and editor files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Files the notebooks write when run
+/*.pt
+/*_results.csv
+
+# Course datasets, not redistributed
+/data/
